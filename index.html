@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Basic meta -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0f2b66" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- SEO -->
+  <title>KAVYA International Pvt Ltd — Cloud Support Experts</title>
+  <meta name="description" content="KAVYA International: Enterprise cloud infrastructure setup, migration, disaster recovery, multi-cloud support (AWS, Azure, GCP, OCI). Reliable project-based pricing and 24/7 expert support." />
+  <meta name="keywords" content="cloud support, cloud migration, AWS, Azure, GCP, disaster recovery, cloud infrastructure, enterprise cloud solutions" />
+  <meta name="author" content="KAVYA International Pvt Ltd" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://kavyainternational.com/index.html" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="KAVYA International — Cloud Support Experts" />
+  <meta property="og:description" content="Enterprise cloud infrastructure setup, migration, disaster recovery and multi-cloud support across AWS, Azure, GCP, OCI." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/optimized/a8.png" />
+  <meta property="og:url" content="https://kavyainternational.com" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="KAVYA International" />
+  <meta name="twitter:description" content="Enterprise cloud infrastructure and managed cloud support services." />
+  <meta name="twitter:image" content="images/optimized/a8.png" />
+
+  <!-- Favicons -->
+  <link rel="icon" href="images/optimized/a9.png" type="image/png" sizes="32x32" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- AOS Animation Library -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Polyfills for older browsers -->
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=default%2CArray.prototype.includes%2CIntersectionObserver"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: '#2d3748',
+              light: '#4a5568',
+              dark: '#1a202c',
+            },
+            secondary: '#0d9488',
+            accent: '#8b5cf6',
+            cloud: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              300: '#cbd5e1',
+              400: '#94a3b8',
+              500: '#64748b',
+              600: '#475569',
+              700: '#334155',
+              800: '#1e293b',
+              900: '#0f172a',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          backgroundImage: {
+            'cloud-pattern': "url('data:image/svg+xml,%3Csvg width=\"60\" height=\"60\" viewBox=\"0 0 60 60\" xmlns=\"http://www.w3.org/2000/svg\",%3E%3Cg fill=\"none\" fill-rule=\"evenodd\",%3E%3Cg fill=\"%23ffffff\" fill-opacity=\"0.1\",%3E%3Cpath d=\"M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\"/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')",
+            'mesh-gradient': 'linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%)',
+            'aurora': 'linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%)',
+          },
+          animation: {
+            'float': 'float 6s ease-in-out infinite',
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'bounce-slow': 'bounce 3s infinite',
+            'spin-slow': 'spin 8s linear infinite',
+            'gradient-shift': 'gradient-shift 8s ease infinite',
+            'aurora-flow': 'aurora-flow 15s ease infinite',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0px)' },
+              '50%': { transform: 'translateY(-20px)' },
+            },
+            'gradient-shift': {
+              '0%, 100%': { backgroundPosition: '0% 50%' },
+              '50%': { backgroundPosition: '100% 50%' },
+            },
+            'aurora-flow': {
+              '0%, 100%': { backgroundPosition: '0% 50%' },
+              '25%': { backgroundPosition: '100% 50%' },
+              '50%': { backgroundPosition: '200% 50%' },
+              '75%': { backgroundPosition: '300% 50%' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style>
+    /* Majestic Custom Styles */
+    .hero-gradient {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 15%, #334155 30%, #475569 45%, #64748b 60%, #0d9488 80%, #8b5cf6 100%);
+      background-size: 400% 400%;
+      animation: gradient-shift 12s ease infinite;
+    }
+    
+    .glass-morphism {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    }
+    
+    .floating-element {
+      animation: float 6s ease-in-out infinite;
+    }
+    
+    .floating-element:nth-child(2) { animation-delay: -2s; }
+    .floating-element:nth-child(3) { animation-delay: -4s; }
+    .floating-element:nth-child(4) { animation-delay: -1s; }
+    .floating-element:nth-child(5) { animation-delay: -3s; }
+    .floating-element:nth-child(6) { animation-delay: -5s; }
+    
+    .aurora-bg {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 25%, #f093fb 50%, #f5576c 75%, #4facfe 100%);
+      background-size: 400% 400%;
+      animation: aurora-flow 15s ease infinite;
+    }
+    
+    .text-gradient {
+      background: linear-gradient(135deg, #0d9488 0%, #14b8a6 50%, #06b6d4 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    
+    .feature-card {
+      background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      border: 1px solid rgba(203, 213, 225, 0.3);
+    }
+    
+    .feature-card:hover {
+      transform: translateY(-16px) scale(1.03);
+      box-shadow: 0 40px 80px rgba(0, 0, 0, 0.15), 0 0 0 1px rgba(13, 148, 136, 0.1);
+      border-color: rgba(13, 148, 136, 0.3);
+    }
+    
+    .feature-icon {
+      background: linear-gradient(135deg, #0d9488 0%, #14b8a6 50%, #06b6d4 100%);
+      box-shadow: 0 12px 40px rgba(13, 148, 136, 0.4);
+    }
+    
+    .stats-card {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.95), rgba(248, 250, 252, 0.95));
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    }
+    
+    .particle {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    
+    .particle-1 {
+      width: 4px;
+      height: 4px;
+      background: rgba(13, 148, 136, 0.6);
+      animation: float 8s ease-in-out infinite;
+    }
+    
+    .particle-2 {
+      width: 6px;
+      height: 6px;
+      background: rgba(139, 92, 246, 0.6);
+      animation: float 10s ease-in-out infinite reverse;
+    }
+    
+    .particle-3 {
+      width: 3px;
+      height: 3px;
+      background: rgba(6, 182, 212, 0.6);
+      animation: float 12s ease-in-out infinite;
+    }
+    
+    .hero-image {
+      filter: drop-shadow(0 25px 50px rgba(0, 0, 0, 0.3));
+      transition: all 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .hero-image:hover {
+      transform: scale(1.05) rotateY(5deg);
+      filter: drop-shadow(0 35px 70px rgba(0, 0, 0, 0.4));
+    }
+    
+    .service-tag {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      transition: all 0.3s ease;
+    }
+    
+    .service-tag:hover {
+      background: rgba(255, 255, 255, 0.25);
+      transform: translateY(-2px);
+    }
+    
+    .btn-majestic {
+      background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%);
+      box-shadow: 0 10px 30px rgba(13, 148, 136, 0.4);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .btn-majestic:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 40px rgba(13, 148, 136, 0.6);
+    }
+    
+    .btn-outline-majestic {
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    
+    .btn-outline-majestic:hover {
+      background: rgba(255, 255, 255, 0.2);
+      border-color: rgba(255, 255, 255, 0.5);
+      transform: translateY(-3px);
+    }
+    
+    .cloud-partner-icon {
+      transition: all 0.3s ease;
+      filter: grayscale(0.3);
+    }
+    
+    .cloud-partner-icon:hover {
+      filter: grayscale(0);
+      transform: scale(1.2);
+    }
+    
+    @keyframes sparkle {
+      0%, 100% { opacity: 0; transform: scale(0); }
+      50% { opacity: 1; transform: scale(1); }
+    }
+    
+    .sparkle {
+      animation: sparkle 2s ease-in-out infinite;
+    }
+    
+    .sparkle:nth-child(2) { animation-delay: 0.5s; }
+    .sparkle:nth-child(3) { animation-delay: 1s; }
+    .sparkle:nth-child(4) { animation-delay: 1.5s; }
+    
+    /* Animation classes */
+    .animate-float {
+      animation: float 6s ease-in-out infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-20px); }
+      100% { transform: translateY(0px); }
+    }
+    .animation-delay-500 { animation-delay: 0.5s; }
+    .animation-delay-1000 { animation-delay: 1s; }
+    .animation-delay-1500 { animation-delay: 1.5s; }
+    .animation-delay-2000 { animation-delay: 2s; }
+    .animation-delay-2500 { animation-delay: 2.5s; }
+    .animation-delay-3000 { animation-delay: 3s; }
+    .animation-delay-4000 { animation-delay: 4s; }
+    
+    .cloud-particle {
+      position: absolute;
+    }
+  </style>
+</head>
+<body class="antialiased text-gray-900 bg-white font-sans overflow-x-hidden" data-aos-easing="ease-out-cubic" data-aos-duration="1000" data-aos-delay="0">
+
+<!-- HEADER -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm border-b shadow-sm transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-6" data-aos="fade-down">
+    <div class="flex items-center justify-between h-20 relative">
+      <a href="index.html" class="inline-flex items-center gap-3 group">
+        <div class="overflow-hidden rounded-full">
+          <img src="images/optimized/a9.png" alt="KAVYA International logo" class="h-10 w-10 object-contain transition-transform duration-500 group-hover:scale-110" />
+        </div>
+        <span class="font-bold text-xl text-primary-dark group-hover:text-secondary transition-colors duration-300">KAVYA International</span>
+      </a>
+      
+      <nav class="hidden md:flex gap-8 items-center text-sm font-medium">
+        <a href="index.html" class="text-secondary font-semibold">Home</a>
+        <a href="services.html" class="text-gray-700 hover:text-secondary transition-colors duration-300">Services</a>
+        <a href="register.html" class="text-gray-700 hover:text-secondary transition-colors duration-300">Register</a>
+        <a href="quote.html" class="text-gray-700 hover:text-secondary transition-colors duration-300">Quote</a>
+      </nav>
+      
+      <div class="hidden md:flex items-center gap-4">
+        <a href="quote.html" class="px-5 py-2.5 rounded-lg bg-secondary text-white text-sm font-medium shadow-md hover:bg-secondary/90 transition-all duration-300 transform hover:-translate-y-1">
+          <span class="flex items-center gap-2">
+            <span>Get Quote</span>
+            <i class="fas fa-arrow-right text-xs"></i>
+          </span>
+        </a>
+      </div>
+      
+      <button id="btn-mobile" class="md:hidden p-2 rounded-md focus:ring-2 focus:ring-secondary/30">
+        <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 block" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="relative overflow-hidden bg-gradient-to-r from-cloud-900 via-cloud-700 to-cloud-600 text-white">
+  <!-- Background Pattern -->
+  <div class="absolute inset-0 bg-cloud-pattern opacity-10 pointer-events-none"></div>
+  
+  <!-- Floating Elements -->
+  <div class="absolute inset-0 overflow-hidden opacity-20 pointer-events-none">
+    <div class="cloud-particle top-1/4 left-1/4 w-20 h-20 bg-cloud-400 rounded-full filter blur-xl animate-float"></div>
+    <div class="cloud-particle top-3/4 left-1/3 w-32 h-32 bg-indigo-300 rounded-full filter blur-xl animate-float animation-delay-1000"></div>
+    <div class="cloud-particle top-1/3 right-1/4 w-24 h-24 bg-purple-300 rounded-full filter blur-xl animate-float animation-delay-2000"></div>
+    <div class="cloud-particle bottom-1/4 right-1/3 w-16 h-16 bg-cloud-300 rounded-full filter blur-xl animate-float animation-delay-3000"></div>
+  </div>
+  
+  <div class="max-w-7xl mx-auto px-6 py-20 grid lg:grid-cols-2 gap-12 items-center">
+    <div data-aos="fade-right" data-aos-duration="1000" data-aos-delay="100">
+      <div class="inline-block px-3 py-1 rounded-full bg-white/20 text-white text-xs font-semibold tracking-wider mb-4">
+        ENTERPRISE CLOUD SOLUTIONS
+      </div>
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6">Transform Your Business with Cloud Computing</h1>
+      <p class="text-lg opacity-90 mb-8">From infrastructure setup to security, migration, and 24/7 management, we provide comprehensive cloud solutions tailored for AWS, Azure, GCP, OCI & more. Future-proof your business with our certified experts.</p>
+      
+      <!-- Cloud Services Tags -->
+      <div class="flex flex-wrap gap-2 mb-8">
+        <span class="px-3 py-1 bg-white/10 rounded-full text-sm">Cloud Infrastructure</span>
+        <span class="px-3 py-1 bg-white/10 rounded-full text-sm">Cloud Migration</span>
+        <span class="px-3 py-1 bg-white/10 rounded-full text-sm">Cloud Security</span>
+        <span class="px-3 py-1 bg-white/10 rounded-full text-sm">DevOps & CI/CD</span>
+        <span class="px-3 py-1 bg-white/10 rounded-full text-sm">Managed Services</span>
+      </div>
+      
+      <div class="flex flex-col sm:flex-row gap-4">
+        <a href="register.html" class="px-6 py-3 bg-white text-cloud-700 font-medium rounded-lg shadow-lg hover:bg-gray-100 transition transform hover:-translate-y-1 hover:shadow-xl duration-300 text-center">
+          <span class="flex items-center justify-center gap-2">
+            <span>Get Started</span>
+            <i class="fas fa-arrow-right text-xs"></i>
+          </span>
+        </a>
+        <a href="quote.html" class="px-6 py-3 border border-white font-medium rounded-lg hover:bg-white hover:text-cloud-700 transition transform hover:-translate-y-1 duration-300 text-center">
+          <span class="flex items-center justify-center gap-2">
+            <span>Request Quote</span>
+            <i class="fas fa-file-invoice-dollar text-xs"></i>
+          </span>
+        </a>
+      </div>
+      
+      <!-- Cloud Partners -->
+      <div class="mt-10">
+        <p class="text-sm text-white/70 mb-3">Trusted Cloud Partners:</p>
+        <div class="flex items-center space-x-6">
+          <i class="fab fa-aws text-2xl text-white/80 hover:text-white transition-colors duration-300"></i>
+          <i class="fab fa-microsoft text-2xl text-white/80 hover:text-white transition-colors duration-300"></i>
+          <i class="fab fa-google text-2xl text-white/80 hover:text-white transition-colors duration-300"></i>
+          <i class="fab fa-digital-ocean text-2xl text-white/80 hover:text-white transition-colors duration-300"></i>
+        </div>
+      </div>
+    </div>
+    
+    <div data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300" class="relative">
+      <div class="absolute -inset-4 bg-cloud-400 rounded-2xl blur-lg opacity-20 animate-pulse"></div>
+      <img src="images/optimized/a8.png" alt="Cloud Solutions" class="relative rounded-xl shadow-2xl transform hover:scale-105 transition-transform duration-700" />
+      
+      <!-- Floating badges -->
+      <div class="absolute -top-6 -right-6 bg-white rounded-lg shadow-lg p-3 animate-float animation-delay-500">
+        <div class="flex items-center gap-2">
+          <div class="text-cloud-600">
+            <i class="fas fa-shield-alt text-xl"></i>
+          </div>
+          <div>
+            <div class="text-xs font-semibold text-gray-800">Enterprise</div>
+            <div class="text-xs text-gray-500">Security</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="absolute -bottom-6 -left-6 bg-white rounded-lg shadow-lg p-3 animate-float animation-delay-1500">
+        <div class="flex items-center gap-2">
+          <div class="text-cloud-600">
+            <i class="fas fa-tachometer-alt text-xl"></i>
+          </div>
+          <div>
+            <div class="text-xs font-semibold text-gray-800">High</div>
+            <div class="text-xs text-gray-500">Performance</div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Additional floating badge -->
+      <div class="absolute top-1/2 -right-8 transform -translate-y-1/2 bg-white rounded-lg shadow-lg p-3 animate-float animation-delay-2500">
+        <div class="flex items-center gap-2">
+          <div class="text-cloud-600">
+            <i class="fas fa-server text-xl"></i>
+          </div>
+          <div>
+            <div class="text-xs font-semibold text-gray-800">Scalable</div>
+            <div class="text-xs text-gray-500">Infrastructure</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Wave separator -->
+  <div class="absolute bottom-0 left-0 right-0 overflow-hidden leading-none w-full">
+    <svg class="relative block w-full h-12 md:h-16" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+      <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="fill-white"></path>
+    </svg>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section id="about" class="py-32 bg-white relative overflow-hidden">
+  <!-- Background decoration -->
+  <div class="absolute top-0 right-0 w-1/2 h-1/2 bg-gradient-to-bl from-cloud-50 to-transparent rounded-bl-full opacity-60"></div>
+  <div class="absolute bottom-0 left-0 w-1/3 h-1/3 bg-gradient-to-tr from-secondary/5 to-transparent rounded-tr-full"></div>
+  
+  <div class="max-w-7xl mx-auto px-6 relative">
+    <div class="text-center max-w-4xl mx-auto mb-24" data-aos="fade-up">
+      <div class="inline-block px-6 py-3 rounded-full bg-gradient-to-r from-secondary/10 to-accent/10 text-secondary text-sm font-bold tracking-wider mb-6">
+        <i class="fas fa-star mr-2"></i>
+        WHY CHOOSE US
+      </div>
+      <h2 class="text-5xl md:text-6xl font-black mb-8 text-primary">
+        Your Trusted Cloud
+        <span class="text-gradient block">Computing Partner</span>
+      </h2>
+      <p class="text-xl text-gray-600 leading-relaxed">
+        We deliver enterprise-grade cloud services with a focus on security, performance, and innovation to help your business thrive in today's digital landscape.
+      </p>
+    </div>
+    
+    <div class="grid md:grid-cols-3 gap-10">
+      <!-- Card 1 -->
+      <div class="feature-card p-10 rounded-3xl group" data-aos="fade-up" data-aos-delay="100">
+        <div class="feature-icon w-20 h-20 rounded-2xl flex items-center justify-center mb-8 text-white transform transition-all duration-500 group-hover:scale-110 group-hover:rotate-6">
+          <i class="fas fa-shield-alt text-2xl"></i>
+        </div>
+        <h3 class="text-3xl font-black mb-6 text-primary group-hover:text-secondary transition-colors duration-300">
+          Certified Cloud Experts
+        </h3>
+        <p class="text-gray-600 mb-8 leading-relaxed text-lg">
+          Our team holds advanced certifications across all major cloud platforms ensuring your infrastructure is designed, implemented, and managed by industry experts.
+        </p>
+        <ul class="space-y-4">
+          <li class="flex items-start">
+            <i class="fas fa-check-circle text-secondary mr-4 mt-1 text-lg"></i>
+            <span class="text-gray-700 font-medium">AWS Solutions Architect & DevOps Professional</span>
+          </li>
+          <li class="flex items-start">
+            <i class="fas fa-check-circle text-secondary mr-4 mt-1 text-lg"></i>
+            <span class="text-gray-700 font-medium">Microsoft Azure Administrator & Security Engineer</span>
+          </li>
+          <li class="flex items-start">
+            <i class="fas fa-check-circle text-secondary mr-4 mt-1 text-lg"></i>
+            <span class="text-gray-700 font-medium">Google Cloud Professional Architect</span>
+          </li>
+        </ul>
+      </div>
+      
+      <!-- Card 2 -->
+      <div class="feature-card p-10 rounded-3xl group" data-aos="fade-up" data-aos-delay="200">
+        <div class="feature-icon w-20 h-20 rounded-2xl flex items-center justify-center mb-8 text-white transform transition-all duration-500 group-hover:scale-110 group-hover:rotate-6">
+          <i class="fas fa-rocket text-2xl"></i>
+        </div>
+        <h3 class="text-3xl font-black mb-6 text-primary group-hover:text-secondary transition-colors duration-300">
+          Proven Track Record
+        </h3>
+        <p class="text-gray-600 mb-8 leading-relaxed text-lg">
+          With 500+ successful projects and 99.9% uptime SLA, we've helped businesses of all sizes achieve their cloud transformation goals.
+        </p>
+        <ul class="space-y-4">
+          <li class="flex items-start">
+            <i class="fas fa-check-circle text-secondary mr-4 mt-1 text-lg"></i>
+            <span class="text-gray-700 font-medium">500+ successful cloud migrations</span>
+          </li>
+          <li class="flex items-start">
+            <i class="fas fa-check-circle text-secondary mr-4 mt-1 text-lg"></i>
+            <span class="text-gray-700 font-medium">99.9% uptime guarantee</span>
+          </li>
+          <li class="flex items-start">
+            <i class="fas fa-check-circle text-secondary mr-4 mt-1 text-lg"></i>
+            <span class="text-gray-700 font-medium">150+ satisfied global clients</span>
+          </li>
+        </ul>
+      </div>
+      
+      <!-- Card 3 -->
+      <div class="feature-card p-10 rounded-3xl group" data-aos="fade-up" data-aos-delay="300">
+        <div class="feature-icon w-20 h-20 rounded-2xl flex items-center justify-center mb-8 text-white transform transition-all duration-500 group-hover:scale-110 group-hover:rotate-6">
+          <i class="fas fa-headset text-2xl"></i>
+        </div>
+        <h3 class="text-3xl font-black mb-6 text-primary group-hover:text-secondary transition-colors duration-300">
+          24/7 Expert Support
+        </h3>
+        <p class="text-gray-600 mb-8 leading-relaxed text-lg">
+          Our dedicated support team is available around the clock to ensure your cloud infrastructure runs smoothly and efficiently.
+        </p>
+        <ul class="space-y-4">
+          <li class="flex items-start">
+            <i class="fas fa-check-circle text-secondary mr-4 mt-1 text-lg"></i>
+            <span class="text-gray-700 font-medium">24/7 monitoring and support</span>
+          </li>
+          <li class="flex items-start">
+            <i class="fas fa-check-circle text-secondary mr-4 mt-1 text-lg"></i>
+            <span class="text-gray-700 font-medium">Proactive issue resolution</span>
+          </li>
+          <li class="flex items-start">
+            <i class="fas fa-check-circle text-secondary mr-4 mt-1 text-lg"></i>
+            <span class="text-gray-700 font-medium">Dedicated account management</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES PREVIEW -->
+<section class="py-24 bg-gradient-to-br from-cloud-50 via-white to-cloud-100 relative overflow-hidden">
+  <div class="absolute inset-0 bg-cloud-pattern opacity-5"></div>
+  
+  <div class="max-w-7xl mx-auto px-6 relative">
+    <div class="text-center mb-20" data-aos="fade-up">
+      <div class="inline-block px-6 py-3 rounded-full bg-gradient-to-r from-secondary/10 to-accent/10 text-secondary text-sm font-bold tracking-wider mb-6">
+        <i class="fas fa-cogs mr-2"></i>
+        OUR SERVICES
+      </div>
+      <h2 class="text-4xl md:text-5xl font-black mb-6 text-primary">
+        Comprehensive Cloud
+        <span class="text-gradient">Solutions Portfolio</span>
+      </h2>
+      <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+        From infrastructure design to ongoing management, we provide end-to-end cloud services tailored to your business needs.
+      </p>
+    </div>
+    
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+      <div class="text-center p-8 rounded-2xl bg-white shadow-lg hover:shadow-xl transition-all duration-300 group" data-aos="zoom-in" data-aos-delay="100">
+        <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+          <i class="fas fa-cloud text-white text-2xl"></i>
+        </div>
+        <h4 class="text-xl font-bold text-primary mb-3 group-hover:text-secondary transition-colors duration-300">Infrastructure</h4>
+        <p class="text-gray-600 leading-relaxed">Scalable cloud architectures designed for performance and reliability.</p>
+      </div>
+      
+      <div class="text-center p-8 rounded-2xl bg-white shadow-lg hover:shadow-xl transition-all duration-300 group" data-aos="zoom-in" data-aos-delay="200">
+        <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+          <i class="fas fa-shield-alt text-white text-2xl"></i>
+        </div>
+        <h4 class="text-xl font-bold text-primary mb-3 group-hover:text-secondary transition-colors duration-300">Security</h4>
+        <p class="text-gray-600 leading-relaxed">Enterprise-grade security with compliance and monitoring.</p>
+      </div>
+      
+      <div class="text-center p-8 rounded-2xl bg-white shadow-lg hover:shadow-xl transition-all duration-300 group" data-aos="zoom-in" data-aos-delay="300">
+        <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+          <i class="fas fa-sync-alt text-white text-2xl"></i>
+        </div>
+        <h4 class="text-xl font-bold text-primary mb-3 group-hover:text-secondary transition-colors duration-300">Migration</h4>
+        <p class="text-gray-600 leading-relaxed">Seamless cloud migration with zero downtime guarantee.</p>
+      </div>
+      
+      <div class="text-center p-8 rounded-2xl bg-white shadow-lg hover:shadow-xl transition-all duration-300 group" data-aos="zoom-in" data-aos-delay="400">
+        <div class="w-16 h-16 bg-gradient-to-br from-orange-500 to-orange-600 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+          <i class="fas fa-headset text-white text-2xl"></i>
+        </div>
+        <h4 class="text-xl font-bold text-primary mb-3 group-hover:text-secondary transition-colors duration-300">Support</h4>
+        <p class="text-gray-600 leading-relaxed">24/7 expert support and proactive monitoring services.</p>
+      </div>
+    </div>
+    
+    <div class="text-center" data-aos="fade-up">
+      <a href="services.html" class="inline-flex items-center px-8 py-4 btn-majestic text-white font-bold rounded-2xl transform hover:-translate-y-2">
+        <span class="mr-3">Explore All Services</span>
+        <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="py-24 bg-gradient-to-br from-cloud-50 to-white relative overflow-hidden">
+  <div class="absolute inset-0 bg-cloud-pattern opacity-5"></div>
+  
+  <div class="max-w-7xl mx-auto px-6 relative">
+    <div class="text-center" data-aos="fade-up">
+      <div class="inline-block px-6 py-3 rounded-full bg-gradient-to-r from-secondary/10 to-accent/10 text-secondary text-sm font-bold tracking-wider mb-6">
+        <i class="fas fa-rocket mr-2"></i>
+        READY TO GET STARTED?
+      </div>
+      <h2 class="text-4xl md:text-5xl font-black mb-8 text-primary">
+        Transform Your Business Today
+      </h2>
+      <p class="text-xl text-gray-600 mb-12 max-w-3xl mx-auto leading-relaxed">
+        Join 150+ companies that trust KAVYA International for their cloud transformation journey. Get started with a free consultation and custom quote.
+      </p>
+      
+      <div class="flex flex-col sm:flex-row gap-6 justify-center">
+        <a href="register.html" class="group px-8 py-4 bg-secondary text-white font-bold rounded-2xl shadow-xl hover:bg-secondary/90 transition-all duration-300 transform hover:-translate-y-2">
+          <span class="flex items-center justify-center gap-3">
+            <i class="fas fa-user-plus group-hover:animate-bounce"></i>
+            <span>Get Started Free</span>
+          </span>
+        </a>
+        <a href="quote.html" class="group px-8 py-4 border-2 border-secondary text-secondary font-bold rounded-2xl hover:bg-secondary hover:text-white transition-all duration-300 transform hover:-translate-y-2">
+          <span class="flex items-center justify-center gap-3">
+            <i class="fas fa-calculator group-hover:animate-pulse"></i>
+            <span>Request Quote</span>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="relative bg-gradient-to-b from-[#0f2b66] to-[#081d4e] text-white py-16 overflow-hidden">
+  <!-- Background Elements -->
+  <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
+    <div class="absolute top-0 left-1/4 w-64 h-64 rounded-full bg-blue-600 opacity-5 blur-3xl"></div>
+    <div class="absolute bottom-0 right-1/4 w-80 h-80 rounded-full bg-purple-600 opacity-5 blur-3xl"></div>
+    
+    <!-- Grid pattern -->
+    <div class="absolute inset-0 opacity-5">
+      <div class="h-full w-full bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCA2MCA2MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZyBmaWxsPSJub25lIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiMyMDIwMjAiIGZpbGwtb3BhY2l0eT0iMC40Ij48cGF0aCBkPSJNMzYgMzRoLTJ2LTRoMnY0em0wLTZ2LTRoLTJ2NGgyek0zMCAzNGgtMnYtNGgydjR6bTAtNnYtNGgtMnY0aDJ6TTI0IDM0aC0ydi00aDJ2NHptMC02di00aC0ydjRoMnoiLz48L2c+PC9nPjwvc3ZnPg==')]">
+      </div>
+    </div>
+  </div>
+  
+  <div class="max-w-7xl mx-auto px-6 relative z-10">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+      <div data-aos="fade-up" data-aos-delay="0">
+        <div class="flex items-center mb-6">
+          <div class="mr-3 bg-gradient-to-r from-blue-500 to-purple-600 rounded-lg p-2">
+            <img src="images/a9.png" alt="KAVYA Logo" class="h-6 w-6 object-contain" />
+          </div>
+          <h3 class="text-2xl font-bold">KAVYA International</h3>
+        </div>
+        <p class="mb-6 text-slate-200 leading-relaxed">Cloud infrastructure, migration, support and multi-cloud solutions with project-based pricing. Trusted by businesses worldwide for reliability, security, and performance.</p>
+        <div class="flex gap-4">
+          <a href="#" class="group bg-blue-900/30 p-2 rounded-full hover:bg-gradient-to-r from-blue-500 to-purple-600 transition-all duration-300">
+            <svg class="h-5 w-5 text-slate-200 group-hover:text-white" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 5 3.66 9.13 8.44 9.88v-6.99H7.9v-2.9h2.54V9.8c0-2.5 1.49-3.88 3.77-3.88 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.9h-2.34V22C18.34 21.13 22 17 22 12z"/></svg>
+          </a>
+          <a href="#" class="group bg-blue-900/30 p-2 rounded-full hover:bg-gradient-to-r from-blue-500 to-purple-600 transition-all duration-300">
+            <svg class="h-5 w-5 text-slate-200 group-hover:text-white" viewBox="0 0 24 24" fill="currentColor"><path d="M22 5.92c-.66.3-1.37.5-2.12.59.76-.45 1.34-1.17 1.62-2.03-.72.42-1.52.73-2.37.9A3.5 3.5 0 0016.15 4c-1.93 0-3.5 1.65-3.5 3.68 0 .29.03.57.1.84-2.91-.15-5.49-1.53-7.22-3.63a3.8 3.8 0 00-.47 1.86c0 1.28.8 2.41 2.01 3.07-.58-.02-1.12-.18-1.6-.44v.04c0 1.79 1.26 3.28 2.95 3.62-.49.14-.99.21-1.51.21-.37 0-.73-.03-1.08-.1.73 2.34 2.84 4.05 5.34 4.1A7.05 7.05 0 012 19.54a9.86 9.86 0 005.34 1.56c6.41 0 9.92-5.55 9.92-10.36v-.47c.68-.46 1.27-1.03 1.73-1.68-.63.28-1.3.47-1.99.56z"/></svg>
+          </a>
+          <a href="#" class="group bg-blue-900/30 p-2 rounded-full hover:bg-gradient-to-r from-blue-500 to-purple-600 transition-all duration-300">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-slate-200 group-hover:text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+        </div>
+      </div>
+      
+      <div data-aos="fade-up" data-aos-delay="100">
+        <h3 class="text-xl font-bold mb-6 flex items-center">
+          <span class="bg-gradient-to-r from-blue-500 to-purple-600 w-8 h-0.5 mr-3"></span>
+          Menu
+        </h3>
+        <ul class="space-y-3">
+          <li>
+            <a href="index.html" class="text-slate-200 hover:text-white transition-colors duration-300 flex items-center group">
+              <span class="bg-blue-800 w-2 h-2 rounded-full mr-2 group-hover:bg-blue-500 transition-colors duration-300"></span>
+              Home
+            </a>
+          </li>
+          <li>
+            <a href="services.html" class="text-slate-200 hover:text-white transition-colors duration-300 flex items-center group">
+              <span class="bg-blue-800 w-2 h-2 rounded-full mr-2 group-hover:bg-blue-500 transition-colors duration-300"></span>
+              Services
+            </a>
+          </li>
+          <li>
+            <a href="#about" class="text-slate-200 hover:text-white transition-colors duration-300 flex items-center group">
+              <span class="bg-blue-800 w-2 h-2 rounded-full mr-2 group-hover:bg-blue-500 transition-colors duration-300"></span>
+              About
+            </a>
+          </li>
+          <li>
+            <a href="register.html" class="text-slate-200 hover:text-white transition-colors duration-300 flex items-center group">
+              <span class="bg-blue-800 w-2 h-2 rounded-full mr-2 group-hover:bg-blue-500 transition-colors duration-300"></span>
+              Register
+            </a>
+          </li>
+          <li>
+            <a href="quote.html" class="text-slate-200 hover:text-white transition-colors duration-300 flex items-center group">
+              <span class="bg-blue-800 w-2 h-2 rounded-full mr-2 group-hover:bg-blue-500 transition-colors duration-300"></span>
+              Quote
+            </a>
+          </li>
+        </ul>
+      </div>
+      
+      <div data-aos="fade-up" data-aos-delay="200">
+        <h3 class="text-xl font-bold mb-6 flex items-center">
+          <span class="bg-gradient-to-r from-blue-500 to-purple-600 w-8 h-0.5 mr-3"></span>
+          Contact Us
+        </h3>
+        <ul class="space-y-4">
+          <li class="flex items-center">
+            <div class="bg-blue-900/30 p-2 rounded-lg mr-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+            </div>
+            <a href="mailto:sales@kavyaint.com" class="text-slate-200 hover:text-white transition-colors duration-300">sales@kavyaint.com</a>
+          </li>
+          <li class="flex items-center">
+            <div class="bg-blue-900/30 p-2 rounded-lg mr-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+              </svg>
+            </div>
+            <a href="tel:+919871666548" class="text-slate-200 hover:text-white transition-colors duration-300">+91 98716 66548</a>
+          </li>
+        </ul>
+        
+        <!-- Newsletter -->
+        <div class="mt-6">
+          <h4 class="text-sm font-semibold uppercase tracking-wider mb-3">Subscribe to our newsletter</h4>
+          <form class="flex">
+            <input type="email" placeholder="Your email" class="bg-blue-900/30 text-white px-4 py-2 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-blue-500 w-full" />
+            <button type="submit" class="bg-gradient-to-r from-blue-500 to-purple-600 text-white px-4 py-2 rounded-r-lg hover:opacity-90 transition-opacity duration-300">
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Bottom bar -->
+    <div class="border-t border-white/10 mt-12 pt-6 text-center">
+      <p class="text-slate-200 text-sm">© <span id="year"></span> KAVYA International Pvt Ltd. All rights reserved.</p>
+    </div>
+  </div>
+  
+  <!-- Back to top button -->
+  <button id="back-to-top" class="fixed bottom-6 right-6 bg-gradient-to-r from-blue-500 to-purple-600 text-white p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300 z-50 hover:shadow-xl transform hover:-translate-y-1">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+    </svg>
+  </button>
+</footer>
+
+<!-- JavaScript -->
+<script>
+  // Initialize AOS
+  AOS.init({
+    duration: 1000,
+    once: true,
+    offset: 100
+  });
+  
+  // Mobile menu toggle
+  const mobileMenuBtn = document.getElementById('btn-mobile');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+  
+  if (mobileMenuBtn) {
+    mobileMenuBtn.addEventListener('click', () => {
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+    });
+  }
+  
+  // Smooth scrolling for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        target.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }
+    });
+  });
+  
+  // Add dynamic particles
+  function createParticle() {
+    const particle = document.createElement('div');
+    particle.className = `particle particle-${Math.floor(Math.random() * 3) + 1}`;
+    particle.style.left = Math.random() * 100 + '%';
+    particle.style.top = Math.random() * 100 + '%';
+    document.querySelector('.hero-gradient').appendChild(particle);
+    
+    setTimeout(() => {
+      particle.remove();
+    }, 12000);
+  }
+  
+  // Create particles periodically
+  setInterval(createParticle, 3000);
+</script>
+
+</body>
+</html>
+
